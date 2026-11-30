@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "camaudit"
+version = "0.1.0"
+description = "Audit the stability, faithfulness and localisation of saliency explanations such as Grad-CAM"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Anika Hossain" }]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "scikit-image>=0.21", "scikit-learn>=1.2"]
+keywords = ["explainable AI", "XAI", "Grad-CAM", "saliency", "medical imaging", "evaluation"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+keras = ["tensorflow>=2.12"]
+dev = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

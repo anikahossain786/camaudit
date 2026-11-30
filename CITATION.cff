@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use camaudit in your research, please cite it as below."
+title: "camaudit: auditing the stability, faithfulness and localisation of saliency explanations"
+type: software
+version: 0.1.0
+date-released: 2026-12-01
+license: MIT
+authors:
+  - family-names: Hossain
+    given-names: Anika
+repository-code: "https://github.com/<your-username>/camaudit"
+keywords:
+  - explainable AI
+  - Grad-CAM
+  - saliency evaluation
+  - medical imaging
