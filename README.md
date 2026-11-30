@@ -60,7 +60,7 @@ The core library has no dependency on a deep-learning framework.
 
 ## Demo (no GPU, runs in seconds)
 
-![A map that ignores the model looks stable but points at the wrong place](assets/stability_vs_localisation.png)
+![A map that ignores the model looks stable but points at the wrong place](assets/camaudit_demo_figure.png)
 
 ```bash
 python examples/toy_demo.py
